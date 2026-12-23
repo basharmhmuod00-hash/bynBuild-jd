@@ -1,0 +1,41 @@
+name: luxury_gifts_app
+description: تطبيق هدايا فاخر مع لوحة تحكم وإرسال مباشر لواتساب
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.3
+  url_launcher: ^6.3.1
+  share_plus: ^10.1.2
+  path_provider: ^2.1.5
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/gifts/gift_01.jpg
+    - assets/gifts/gift_02.jpg
+    - assets/gifts/gift_03.jpg
+    - assets/gifts/gift_04.jpg
+    - assets/gifts/gift_05.jpg
+    - assets/gifts/gift_06.jpg
+    - assets/gifts/gift_07.jpg
+    - assets/gifts/gift_08.jpg
+    - assets/gifts/gift_09.jpg
+    - assets/gifts/gift_10.jpg
+    - assets/gifts/gift_11.jpg
+    - assets/gifts/gift_12.jpg
+    - assets/gifts/gift_13.jpg
+    - assets/gifts/gift_14.jpg
+    - assets/gifts/gift_15.jpg
+    - assets/gifts/gift_16.jpg
+    - assets/gifts/gift_17.jpg
+    - assets/gifts/gift_18.jpg
+    - assets/gifts/gift_19.jpg
+    - assets/gifts/gift_20.jpg
+    - assets/gifts/gift_21.jpg
